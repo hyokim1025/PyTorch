@@ -1,0 +1,18 @@
+# 데이터 (용량이 커서 GitHub에 올리지 않음)
+chap*/data/
+chap*/data.zip
+chap07/.data/
+chap07/MNIST_DATASET/
+
+# 학습하면서 생기는 모델·로그 파일
+*.pt
+*.pth
+*.model
+*.nlp
+chap13/scalar/
+hs_err_pid*.log
+
+# PyCharm / Jupyter / 파이썬 캐시
+.idea/
+.ipynb_checkpoints/
+__pycache__/
